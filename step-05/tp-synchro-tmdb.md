@@ -129,7 +129,7 @@ Sont donc refusés : un `cron` système, `node-cron` ou un autre planificateur, 
 
 ### Séance 2 (3h30) : alerter les utilisateurs, étapes 8 à 10
 
-- **2h45 :** suivi d'un film, alertes du jour J et commande `notify:movie-releases` (étapes 8 à 10). Si la séance 1 n'est pas terminée, finissez-la d'abord.
+- **2h45 :** suivi d'un film, alertes du jour J et commande `notify:movie-releases` (étapes 8 à 10). Si la séance 1 n'est pas terminée, finissez-la d'abord. Si vous avez tout terminé, passez à _Pour aller plus loin : les serveurs MCP_.
 - **15 min :** finalisation du `README.md` et **push final**.
 - **30 min :** questions-réponses avec le groupe sur vos README et votre code.
 
@@ -292,6 +292,38 @@ Critères de réussite :
 
 ✅ **Vérification** : faites suivre un même film à deux utilisateurs, passez sa date de sortie à aujourd'hui en base, lancez la commande deux fois avec le worker démarré. Vous devez recevoir **deux** emails, pas quatre.
 
+## Pour aller plus loin : les serveurs MCP
+
+**Pour ceux qui ont terminé les étapes 1 à 10**, README compris. C'est un travail de recherche : **aucun code n'est demandé**.
+
+Votre agent IA sait lire vos fichiers et lancer des commandes. Un **serveur MCP** (_Model Context Protocol_) lui ouvre d'autres possibilités. À vous de découvrir lesquelles, puis d'imaginer ce que cela apporterait au ciné-club.
+
+### 1. Comprendre
+
+Expliquez **avec vos mots**, comme à un camarade qui n'en a jamais entendu parler :
+
+- Qu'est-ce qu'un serveur MCP ? Quel problème résout-il ?
+- Qui parle à qui ? Situez l'utilisateur, l'agent IA, le serveur MCP et l'application.
+- Un serveur MCP peut exposer des **tools**, des **resources** et des **prompts**. Quelle est la différence ? Donnez un exemple de chaque pour le ciné-club.
+- Quelle différence avec une API REST classique ? Avec une skill ?
+- Un serveur MCP peut communiquer en **stdio** ou en **HTTP**. Dans quel cas choisir l'un ou l'autre ?
+
+### 2. Imaginer un serveur MCP pour le ciné-club
+
+Proposez comment en mettre un en place sur **votre** projet :
+
+- **l'usage** : qui s'en sert, et pour quoi faire ? Par exemple, demander à son agent « quels films que je suis sortent ce mois-ci ? » ;
+- **deux ou trois tools** : pour chacun, son nom, sa description, ses paramètres et ce qu'il renvoie ;
+- **l'intégration** : quel paquet ou SDK utiliser, où placer le code, et quels services, modèles ou jobs existants réutiliser ;
+- **la sécurité** : comment savoir quel utilisateur fait la demande ? Quelles actions ne faut-il **pas** exposer, et pourquoi ?
+
+Critères de réussite :
+
+- l'explication est rédigée par vous, et vous savez la présenter à l'oral sans la lire ;
+- la proposition s'appuie sur le code de votre projet, pas sur un exemple générique ;
+- la description de chaque tool permet à un agent de savoir **quand** l'utiliser ;
+- vous citez les sources consultées.
+
 ---
 
 ## Indices
@@ -322,6 +354,7 @@ Pas de code, mais quelques pistes pour ne pas rester bloqué :
 - **TMDB, prochaines sorties :** <https://developer.themoviedb.org/reference/movie-upcoming-list>
 - **`@adonisjs/mail` :** <https://www.npmjs.com/package/@adonisjs/mail>
 - **MailDev :** <https://github.com/maildev/maildev>
+- **Model Context Protocol** (pour aller plus loin) : <https://modelcontextprotocol.io/>
 
 ## Rendu
 
@@ -352,6 +385,7 @@ Il contient :
 5. **Un schéma, fait par moi**, du parcours d'une alerte de sortie : du clic sur « M'avertir à la sortie » jusqu'à l'email reçu, en passant par les process, les files et les jobs. Un schéma en texte dans le README ou la photo d'un schéma dessiné à la main, au choix.
 6. **Ce qui m'a posé problème** : une erreur rencontrée, comment je l'ai comprise et corrigée.
 7. **Ce que je n'ai pas compris ou pas terminé**, honnêtement. Ce n'est pas pénalisant : c'est ce qui permet de reprendre ces points avec vous.
+8. **Les serveurs MCP** (seulement si vous avez traité _Pour aller plus loin_) : votre explication et votre proposition pour le ciné-club.
 
 ### Contrôle de la compréhension
 
